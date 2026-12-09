@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(128, 8, 78);
+}
+
+#resultado {
+    background-color: rgb(201, 149, 179);
+    padding: 20px;
+    margin: 20px;
+}
