@@ -1,0 +1,48 @@
+ /* Reseteo básico y centrado total en pantalla */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center; /* Centra horizontalmente */
+            align-items: center;     /* Centra verticalmente */
+            background-color: #f4f4f9;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Estilo de la caja contenedora */
+        .container {
+            background-color: #ffffff;
+            padding: 30px 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        /* Quitar puntos y márgenes de la lista */
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            margin: 15px 0;
+        }
+
+        /* Estilo de los enlaces */
+        a {
+            text-decoration: none;
+            color: #333333;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #007bff;
+        }
+
+        /* Destacar la opción con id="special" */
+        #special a {
+            color: #e63946;
+            font-weight: bold;
+        }
